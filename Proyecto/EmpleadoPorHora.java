@@ -1,4 +1,4 @@
-package TP_03.ejercicio2.src;
+import java.util.Objects;
 
 public class EmpleadoPorHora extends Empleado {
     private int horasTrabajadas;

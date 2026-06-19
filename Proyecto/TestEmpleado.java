@@ -1,5 +1,4 @@
-package TP_03.ejercicio2.src;
-
+import java.util.Objects;
 public class TestEmpleado {
     public static void main (String[] args){
         Empleado[] misEmpleados = {
